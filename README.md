@@ -74,14 +74,7 @@ int main()
     printf("\nPrivate Key: %lld", x);
 
     printf("\n\nOriginal Message: %lld", m);
-ELGAMAL ALGORITHM
 
-Public Key: (23, 5, 8)
-Private Key: 6
-
-Original Message: 10
-Encrypted Message: (10, 14)
-Decrypted Message: 10
 
     printf("\nEncrypted Message: (%lld, %lld)", c1, c2);
 
@@ -97,10 +90,13 @@ Decrypted Message: 10
 ELGAMAL ALGORITHM
 
 Public Key: (23, 5, 8)
+
 Private Key: 6
 
 Original Message: 10
+
 Encrypted Message: (10, 14)
+
 Decrypted Message: 10
 
 
